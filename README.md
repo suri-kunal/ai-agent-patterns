@@ -1,0 +1,1 @@
+i have just put all chapters here for people who need to access these chapters from behind a firewall. please refer to https://docs.google.com/document/d/1rsaK53T3Lg5KoGwvf8ukOUvbELRtH-V0LnOIFDxBryE for the real stuff
